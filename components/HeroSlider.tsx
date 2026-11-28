@@ -17,6 +17,10 @@ const slides = [
     src: "/images/homehero3.jpeg",
     label: "SATYA professional service team",
   },
+  {
+    src: "/images/homehero4.webp",
+    label: "SATYA facility services team",
+  },
 ];
 
 export default function HeroSlider() {

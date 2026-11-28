@@ -51,7 +51,7 @@ export default function Home() {
     <div className="intro-visual intro-visual-large">
       <div className="intro-image-frame">
         <Image
-          src="./images/about.webp"
+          src="/images/aboutintro.webp"
           alt="SATYA Facility Services team"
           fill
           priority
@@ -256,48 +256,49 @@ export default function Home() {
               <h2>
                 A clear approach.
                 <br />
-                <em>Better results.</em>
+                <em>Better care.</em>
               </h2>
             </div>
             <p>
-              We understand your facility's needs, plan the right services and
-              set clear standards to keep your space running smoothly.
+              At SATYA Facility, we understand your needs, plan the right
+              services and work to keep your premises clean, safe and
+              well-maintained.
             </p>
           </div>
           <div className="process-grid">
             <article>
               <MapPin />
-              <h3>Understand your requirements</h3>
+              <h3>Understand your needs</h3>
               <p>
-                We assess your premises and daily needs, from <strong>commercial
-                cleaning services</strong> and housekeeping to security and
-                patient care.
+                We learn about your premises and daily requirements to recommend
+                the right cleaning, security and care services.
               </p>
             </article>
             <article>
               <Users />
               <h3>Plan the right support</h3>
               <p>
-                We match services and manpower to your needs, from
-                <strong> security guard services</strong> to <strong>General
-                Duty Assistant services</strong>.
+                We assign trained staff for your requirements, from
+                <strong> Commercial Cleaning Services</strong> and
+                <strong> Security Guard Services</strong> to
+                <strong> General Duty Assistant Services</strong>.
               </p>
             </article>
             <article>
               <ClipboardCheck />
-              <h3>Establish clear standards</h3>
+              <h3>Set clear service standards</h3>
               <p>
-                We set clear schedules and routines for <strong>professional
-                housekeeping services</strong> and <strong>commercial cleaning
-                services</strong>.
+                We create simple schedules and routines for cleaning,
+                housekeeping and security to ensure your space is cared for
+                properly.
               </p>
             </article>
             <article>
               <Star />
-              <h3>Maintain service standards</h3>
+              <h3>Maintain service quality</h3>
               <p>
-                Regular supervision and review help keep service consistent and
-                your premises clean, secure and well-managed.
+                We regularly review our work to keep services consistent and
+                your premises clean, safe and comfortable.
               </p>
             </article>
           </div>
@@ -316,13 +317,15 @@ export default function Home() {
         <div className="container visual-banner-content">
           <span className="eyebrow light">THE PEOPLE BEHIND THE PROMISE</span>
           <h2>
-            Great spaces are
+            Great spaces begin with
             <br />
-            made by <em>great people.</em>
+            <em>people who care.</em>
           </h2>
           <p>
-            From security professionals to housekeeping teams and patient care
-            attendants, every role contributes to a better experience.
+            Behind every clean, safe and comfortable space is a team that takes
+            pride in its work. From housekeeping and security to patient care,
+            our trained professionals bring dedication, reliability and care to
+            every service they provide.
           </p>
           <Link className="btn btn-lime" href="/team">
             Meet our service teams <ArrowUpRight size={17} />
@@ -343,30 +346,30 @@ export default function Home() {
               </h2>
             </div>
             <Link className="text-link" href="/gallery">
-              View all 16 visuals <ArrowRight size={17} />
+              View all 50 visuals <ArrowRight size={17} />
             </Link>
           </div>
           <div className="preview-grid">
             <Link href="/gallery" className="preview-main">
               <Image
-                src={gallery[0]}
-                alt="SATYA facility services overview"
+                src="/gallery/004.webp"
+                alt="SATYA facility services gallery image"
                 fill
                 sizes="60vw"
               />
             </Link>
             <Link href="/gallery" className="preview-tile">
               <Image
-                src={gallery[2]}
-                alt="SATYA floor cleaning service brochure"
+                src="/gallery/005.webp"
+                alt="SATYA facility services gallery image"
                 fill
                 sizes="30vw"
               />
             </Link>
             <Link href="/gallery" className="preview-tile">
               <Image
-                src={gallery[1]}
-                alt="SATYA patient care brochure"
+                src="/gallery/007.webp"
+                alt="SATYA facility services gallery image"
                 fill
                 sizes="30vw"
               />
@@ -419,27 +422,30 @@ export default function Home() {
               <span /> SERVICE PRESENCE
             </div>
             <h2>
-              Rooted in the region.
+              A Strong Presence.
               <br />
-              <em>Ready to support.</em>
+              <em>Support Within Reach.</em>
             </h2>
             <p>
-              SATYAâ€™s brochure highlights service locations across the Tricity
-              and nearby areas.
+              SATYA Facility provides reliable cleaning, security and care
+              services across the Tricity and nearby areas. Our local presence
+              helps us deliver the right support to businesses and healthcare
+              facilities. Our network extends across the Tricity and nearby
+              regions, bringing support closer to you.
             </p>
           </div>
           <div className="coverage-places">
             <span>
-              <MapPin /> Mohali
-            </span>
-            <span>
-              <MapPin /> Kharar
+              <MapPin /> Derabassi
             </span>
             <span>
               <MapPin /> Zirakpur
             </span>
             <span>
               <MapPin /> Panchkula
+            </span>
+            <span>
+              <MapPin /> Mohali
             </span>
           </div>
         </div>

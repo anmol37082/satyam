@@ -32,18 +32,6 @@ export default function Header() {
 
   return (
     <>
-      <div className="topbar">
-        <div className="container topbar-inner">
-          <div>
-            <a href="tel:+919815088606">
-              <Phone size={13} /> +91 98150 88606
-            </a>
-            <a href="mailto:satyafacility8@gmail.com">
-              <Mail size={13} /> satyafacility8@gmail.com
-            </a>
-          </div>
-        </div>
-      </div>
       <header className={`header${scrolled ? " scrolled" : ""}`}>
         <div className="container nav-wrap">
           <Link

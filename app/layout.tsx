@@ -8,6 +8,10 @@ export const metadata: Metadata = {
   title: "SATYA Facility Services Pvt. Ltd. | Complete Facility Management",
   description:
     "Security, housekeeping, patient care, cleaning, gardening and manpower support by SATYA Facility Services in Mohali, Punjab.",
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+  },
 };
 export default function RootLayout({
   children,

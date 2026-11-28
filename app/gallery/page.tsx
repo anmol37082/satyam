@@ -59,7 +59,7 @@ export default function Gallery() {
                 <span /> VISUAL PORTFOLIO
               </div>
               <h2>
-                16 visuals. One
+                50 visuals. One
                 <br />
                 <em>complete service story.</em>
               </h2>
@@ -78,7 +78,7 @@ export default function Gallery() {
               >
                 <Image
                   src={src}
-                  alt={`SATYA ${labels[i]} brochure`}
+                  alt={`SATYA ${labels[i] ?? `facility services visual ${i + 1}`} brochure`}
                   fill
                   sizes="(max-width:700px) 50vw,25vw"
                 />
@@ -101,7 +101,7 @@ export default function Gallery() {
             aria-label="Previous image"
             onClick={(e) => {
               e.stopPropagation();
-              setActive((active + 15) % 16);
+              setActive((active + gallery.length - 1) % gallery.length);
             }}
           >
             <ChevronLeft />
@@ -109,13 +109,14 @@ export default function Gallery() {
           <div className="lightbox-image" onClick={(e) => e.stopPropagation()}>
             <Image
               src={gallery[active]}
-              alt={labels[active]}
+              alt={labels[active] ?? `Facility services visual ${active + 1}`}
               fill
               sizes="90vw"
               style={{ objectFit: "contain" }}
             />
             <span>
-              {String(active + 1).padStart(2, "0")} / 16 · {labels[active]}
+              {String(active + 1).padStart(2, "0")} / {gallery.length} ·{" "}
+              {labels[active] ?? `Facility services visual ${active + 1}`}
             </span>
           </div>
           <button
@@ -123,7 +124,7 @@ export default function Gallery() {
             aria-label="Next image"
             onClick={(e) => {
               e.stopPropagation();
-              setActive((active + 1) % 16);
+              setActive((active + 1) % gallery.length);
             }}
           >
             <ChevronRight />

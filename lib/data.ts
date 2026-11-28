@@ -196,24 +196,10 @@ export const serviceImages: Record<(typeof services)[number]["slug"], string> = 
   "office-cleaning": "/images/office-cleaning.webp",
   "hospitality-staff": "/images/hospitality-staff.webp",
 };
-export const gallery = [
-  "/gallery/CompleteFacilitySolutions.webp",
-  "/gallery/PatientCareServices.webp",
-  "/gallery/SingleDiscMachineCleaning.webp",
-  "/gallery/WhatsApp Image 2026-11-16 at 12.44.48.jpeg",
-  "/gallery/WhatsApp Image 2026-11-16 at 12.44.49 (1).jpeg",
-  "/gallery/WhatsApp Image 2026-11-16 at 12.44.49.jpeg",
-  "/gallery/WhatsApp Image 2026-11-16 at 12.44.51.jpeg",
-  "/gallery/WhatsApp Image 2026-11-16 at 12.44.53.jpeg",
-  "/gallery/WhatsApp Image 2026-11-16 at 12.44.54.jpeg",
-  "/gallery/WhatsApp Image 2026-11-16 at 12.44.56.jpeg",
-  "/gallery/WhatsApp Image 2026-11-16 at 12.44.57.jpeg",
-  "/gallery/WhatsApp Image 2026-11-16 at 12.44.59.jpeg",
-  "/gallery/WhatsApp Image 2026-11-16 at 12.45.00.jpeg",
-  "/gallery/WhatsApp Image 2026-11-16 at 12.45.01.jpeg",
-  "/gallery/WhatsApp Image 2026-11-16 at 12.45.03.jpeg",
-  "/gallery/WhatsApp Image 2026-11-16 at 12.45.05.jpeg",
-];
+export const gallery = Array.from(
+  { length: 50 },
+  (_, index) => `/gallery/${String(index + 1).padStart(3, "0")}.webp`,
+);
 export const contact = {
   phone1: "9815088606",
   phone2: "7717440566",

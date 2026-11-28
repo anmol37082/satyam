@@ -8,28 +8,22 @@ import {
   Eye,
   CheckCircle2,
   Building2,
-  Users,
 } from "lucide-react";
 
 const clientSectors = [
   {
     title: "Healthcare & hospitals",
-    description: "Housekeeping, security and patient-care support for healthcare environments.",
+    description: "Patient Care Services and General Duty Assistant Services that support healthcare teams and provide attentive care to patients.",
     icon: HeartHandshake,
   },
   {
     title: "Offices & workplaces",
-    description: "Facility teams that help workplaces stay clean, safe and welcoming.",
+    description: "Commercial Cleaning Services and Professional Security Services to keep workplaces clean, organised and secure.",
     icon: Building2,
   },
   {
-    title: "Home-care settings",
-    description: "Compassionate assistance with daily activities and personal care.",
-    icon: Users,
-  },
-  {
     title: "Shared spaces & facilities",
-    description: "Housekeeping, security and upkeep for the spaces people use every day.",
+    description: "House Cleaning Services, Glass Cleaning Services and security support to maintain clean, welcoming and well-protected spaces.",
     icon: ShieldCheck,
   },
 ];
@@ -50,15 +44,16 @@ export default function About() {
             <span /> ABOUT SATYA
           </div>
           <h1>
-            Care for spaces.
+            Caring for Every Space.
             <br />
-            <em>Respect for people.</em>
+            <em>Valuing Every Life.</em>
           </h1>
           <p>
-            SATYA provides trained security, housekeeping, patient care,
-            gardening and cleaning teams that help workplaces, healthcare
-            facilities and shared spaces stay safe, welcoming and cared for
-            every single day.
+            At SATYA, we believe every space deserves the right care and every
+            individual deserves attention and respect. From security and
+            housekeeping to patient care, gardening and cleaning, our trained
+            professionals bring reliability, dedication and compassion to every
+            environment.
           </p>
         </div>
       </section>
@@ -67,7 +62,7 @@ export default function About() {
           <div className="intro-visual intro-visual-large">
             <div className="intro-image-frame">
               <Image
-                src="/images/about.webp"
+                src="/images/aboutintro.webp"
                 alt="SATYA Facility Services team"
                 fill
                 priority
@@ -134,14 +129,14 @@ export default function About() {
                 <span /> SECTORS WE SUPPORT
               </div>
               <h2>
-                Spaces we
+                Spaces that deserve
                 <br />
-                <em>help care for.</em>
+                <em>better care.</em>
               </h2>
             </div>
             <p>
-              Our facility and care teams support healthcare, workplace and
-              shared environments.
+              Reliable cleaning, security and care services for the places
+              where people live, work and receive care.
             </p>
           </div>
           <div className="client-list-grid">
@@ -182,8 +177,11 @@ export default function About() {
               <span className="guide-card-icon"><Target /></span>
               <h3>Our mission</h3>
               <p>
-                To provide dependable facility support through trained teams,
-                practical routines and a commitment to service quality.
+                To make everyday spaces better through reliable facility and
+                care services. From <strong>Cleaning Services</strong> and
+                <strong> Professional Security Services</strong> to
+                <strong> Patient Care Services</strong>, we focus on quality
+                work, trained teams and the comfort of the people we serve.
               </p>
             </article>
             <article className="guide-card">
@@ -191,8 +189,10 @@ export default function About() {
               <span className="guide-card-icon"><Eye /></span>
               <h3>Our vision</h3>
               <p>
-                To help create cleaner spaces, safer environments and brighter
-                everyday experiences.
+                To become a trusted name in facility management and care by
+                setting higher standards for cleanliness, safety and service.
+                We aim to create environments where people feel secure,
+                supported and comfortable every day.
               </p>
             </article>
             <article className="guide-card">
@@ -200,8 +200,11 @@ export default function About() {
               <span className="guide-card-icon"><HeartHandshake /></span>
               <h3>Our values</h3>
               <p>
-                Professionalism, reliability, trust, compassion and respect for
-                the people who use every space.
+                We believe good service begins with respect, responsibility and
+                genuine care. Whether providing <strong>Home Care Services</strong>,
+                <strong> Commercial Cleaning Services</strong> or security
+                support, we value honesty, professionalism and the trust people
+                place in us.
               </p>
             </article>
           </div>
@@ -215,9 +218,9 @@ export default function About() {
               <span /> WHAT YOU CAN EXPECT
             </div>
             <h2>
-              Our promise is
+              Our promise is in
               <br />
-              <em>in the way we work.</em>
+              <em>every service.</em>
             </h2>
           </div>
           <div className="promise-list">
@@ -225,16 +228,16 @@ export default function About() {
               <CheckCircle2 /> Trained & verified staff
             </p>
             <p>
-              <CheckCircle2 /> Uniformed professionals
+              <CheckCircle2 /> Consistent quality in every service
             </p>
             <p>
-              <CheckCircle2 /> Quality service assurance
+              <CheckCircle2 /> Reliable cleaning, security and care teams
             </p>
             <p>
-              <CheckCircle2 /> Punctual and customized support
+              <CheckCircle2 /> Uniformed and well-prepared professionals
             </p>
             <p>
-              <CheckCircle2 /> Reliable and trustworthy service teams
+              <CheckCircle2 /> Timely support tailored to your needs
             </p>
           </div>
         </div>
