@@ -1,36 +1,25 @@
-const reviewServices = [
-  "Facility management",
-  "Housekeeping",
-  "Patient care",
-  "Security",
-  "Deep cleaning",
-  "Gardening & landscaping",
-  "Manpower support",
-  "Floor care",
-  "Team training",
-  "Integrated services",
-];
+import { reviews } from "../review-data";
 
 export default function ReviewsPage() {
   return (
     <section className="section reviews-page">
       <div className="container">
         <div className="reviews-page-heading">
-          <h1>Client reviews</h1>
+          <h1>Trusted Partnerships. Meaningful Experiences.</h1>
+          <p>We value every perspective and believe that genuine feedback helps us build stronger relationships and deliver better experiences.</p>
         </div>
         <div className="testimonials-grid">
-          {reviewServices.map((service, index) => (
-            <article className="testimonial-card" key={service}>
+          {reviews.map((review, index) => (
+            <article className="testimonial-card" key={review.organization}>
               <span className="testimonial-mark" aria-hidden="true">&ldquo;</span>
-              <span className="testimonial-label">{service}</span>
-              <p>Approved client feedback will appear here.</p>
+              <span className="testimonial-label">{review.service}</span>
+              <p>{review.quote}</p>
               <div className="testimonial-author">
                 <span className="testimonial-avatar" aria-hidden="true">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <span>
-                  <strong>Client name</strong>
-                  <small>Organization</small>
+                  <strong>{review.organization}</strong>
                 </span>
               </div>
             </article>

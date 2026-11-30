@@ -6,15 +6,15 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 
 const slides = [
   {
-    src: "/images/homehero1.jpeg",
+    src: "/images/homehero1.webp",
     label: "SATYA facility services",
   },
   {
-    src: "/images/homehero2.jpeg",
+    src: "/images/homehero2.webp",
     label: "Professional facility management",
   },
   {
-    src: "/images/homehero3.jpeg",
+    src: "/images/homehero3.webp",
     label: "SATYA professional service team",
   },
   {

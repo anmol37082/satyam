@@ -4011,11 +4011,26 @@ p {
 
 /* Full-photo service cards with a readable frosted-glass text panel. */
 .services-grid .service-card {
-  min-height: 430px;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 5 / 6;
   padding: 18px;
   background: var(--navy);
   border: 1px solid #ffffff35;
-  border-radius: 18px;
+  border-radius: 14px;
+}
+
+@media (min-width: 761px) {
+  .services-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .services-grid .service-card {
+    width: 100%;
+    justify-self: center;
+  }
 }
 
 .services-grid .service-card-photo {
@@ -4259,10 +4274,6 @@ p {
 }
 
 @media (max-width: 700px) {
-  .services-grid .service-card {
-    min-height: 390px;
-  }
-
   .services-grid .service-card-icon {
     top: 30px;
     right: 30px;

@@ -1,5 +1,6 @@
 ﻿import Image from "next/image";
 import Link from "next/link";
+import { reviews } from "./review-data";
 import {
   ArrowUpRight,
   ArrowRight,
@@ -385,29 +386,28 @@ export default function Home() {
                 <span /> CLIENT EXPERIENCES
               </div>
               <h2>
-                Trusted service.
+                Trusted Partnerships.
                 <br />
-                <em>Real feedback.</em>
+                <em>Meaningful Experiences.</em>
               </h2>
             </div>
             <p className="testimonials-intro">
-              We value the experiences of the people and teams we support.
+              We value every perspective and believe that genuine feedback helps us build stronger relationships and deliver better experiences.
             </p>
             <Link className="btn btn-dark testimonials-read-all" href="/reviews">
               Read all <ArrowUpRight size={17} />
             </Link>
           </div>
           <div className="testimonials-grid">
-            {["Facility management", "Housekeeping", "Patient care"].map((service) => (
-              <article className="testimonial-card" key={service}>
+            {reviews.slice(0, 3).map((review, index) => (
+              <article className="testimonial-card" key={review.organization}>
                 <span className="testimonial-mark" aria-hidden="true">&ldquo;</span>
-                <span className="testimonial-label">{service}</span>
-                <p>Approved client feedback will appear here.</p>
+                <span className="testimonial-label">{review.service}</span>
+                <p>{review.quote}</p>
                 <div className="testimonial-author">
-                  <span className="testimonial-avatar" aria-hidden="true">SATYA</span>
+                  <span className="testimonial-avatar" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
                   <span>
-                    <strong>Client name</strong>
-                    <small>Organization</small>
+                    <strong>{review.organization}</strong>
                   </span>
                 </div>
               </article>
