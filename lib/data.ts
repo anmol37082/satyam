@@ -196,10 +196,13 @@ export const serviceImages: Record<(typeof services)[number]["slug"], string> = 
   "office-cleaning": "/images/office-cleaning.webp",
   "hospitality-staff": "/images/hospitality-staff.webp",
 };
-export const gallery = Array.from(
-  { length: 50 },
-  (_, index) => `/gallery/${String(index + 1).padStart(3, "0")}.webp`,
-);
+const removedGalleryImages = new Set([
+  "002", "050", "049", "048", "047", "046", "040", "034", "032", "030",
+  "029", "026", "023", "022", "021", "020", "018", "012", "007", "006",
+]);
+export const gallery = Array.from({ length: 50 }, (_, index) => index + 1)
+  .filter((number) => !removedGalleryImages.has(String(number).padStart(3, "0")))
+  .map((number) => `/gallery/${String(number).padStart(3, "0")}.webp`);
 export const contact = {
   phone1: "9815088606",
   phone2: "7717440566",

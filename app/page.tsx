@@ -369,7 +369,7 @@ export default function Home() {
             </Link>
             <Link href="/gallery" className="preview-tile">
               <Image
-                src="/gallery/007.webp"
+                src="/gallery/008.webp"
                 alt="SATYA facility services gallery image"
                 fill
                 sizes="30vw"

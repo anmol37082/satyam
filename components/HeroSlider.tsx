@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 
 const slides = [
   {
@@ -86,6 +86,9 @@ export default function HeroSlider() {
           security, patient care and manpower services, we help keep your spaces
           clean, safe and well-managed.
         </p>
+        <a className="btn btn-lime hero-explore" href="/services">
+          Explore our services <ArrowUpRight size={18} aria-hidden="true" />
+        </a>
       </div>
       <div
         className="hero-slider-controls"

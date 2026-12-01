@@ -27,7 +27,7 @@ export default function Gallery() {
     <>
       <section className="page-hero page-hero-photo">
         <Image
-          src="/images/about.webp"
+          src="/images/satya-team-hero.png"
           alt="Facility services in action"
           fill
           priority
@@ -59,7 +59,7 @@ export default function Gallery() {
                 <span /> VISUAL PORTFOLIO
               </div>
               <h2>
-                50 visuals. One
+                30 visuals. One
                 <br />
                 <em>complete service story.</em>
               </h2>

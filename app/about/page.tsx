@@ -33,7 +33,7 @@ export default function About() {
     <>
       <section className="page-hero page-hero-photo">
         <Image
-          src="/images/about.webp"
+          src="/images/aboutintro.webp"
           alt="Facility services team"
           fill
           priority
