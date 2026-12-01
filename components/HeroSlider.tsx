@@ -77,14 +77,14 @@ export default function HeroSlider() {
       <div className="hero-shade" aria-hidden="true" />
       <div className="container hero-content">
         <h1>
-          <em>One Partner for All</em>
+          <em>One Team for All</em>
           <br />
           Your Facility Needs.
         </h1>
         <p>
-          From professional housekeeping, commercial and deep home cleaning to
-          security, patient care and manpower services, we help keep your spaces
-          clean, safe and well-managed.
+          From housekeeping and office cleaning to security, patient care,
+          gardening and manpower services, we help keep your workplace clean,
+          safe and well-managed.
         </p>
         <a className="btn btn-lime hero-explore" href="/services">
           Explore our services <ArrowUpRight size={18} aria-hidden="true" />

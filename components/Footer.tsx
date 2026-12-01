@@ -13,7 +13,6 @@ import {
   ChevronRight,
   Shield,
   Brush,
-  Layers,
 } from "lucide-react";
 import { contact } from "@/lib/data";
 
@@ -36,14 +35,29 @@ const services = [
     icon: Brush,
   },
   {
-    label: "Patient care",
-    href: "/services/patient-care-services",
+    label: "Gardening & landscaping",
+    href: "/services/gardening-landscaping",
+    icon: Brush,
+  },
+  {
+    label: "Driver services",
+    href: "/services/driver-services",
     icon: Users,
   },
   {
-    label: "Floor cleaning",
-    href: "/services/single-disc-floor-cleaning",
-    icon: Layers,
+    label: "Pantry services",
+    href: "/services/pantry-services",
+    icon: Brush,
+  },
+  {
+    label: "General Duty Assistant (GDA)",
+    href: "/services/gda-services",
+    icon: Users,
+  },
+  {
+    label: "Patient care",
+    href: "/services/patient-care-services",
+    icon: Users,
   },
 ];
 

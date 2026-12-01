@@ -77,48 +77,50 @@ export default function Home() {
     <div className="intro-copy">
 
       <div className="eyebrow">
-        <span /> WHO WE ARE
+        <span /> INTRODUCTION
       </div>
 
       <h2>
-        <em>The care behind every</em>
+        <em>Taking Care of the</em>
         <br />
-        well-managed space.
+        Spaces That Matter.
       </h2>
 
       <div className="intro-heading-line" />
 
       <p className="lead">
-        A well-managed space is more than what you see. It's the comfort of a
-        clean environment, the confidence of reliable security and the
-        reassurance of having the right care when it matters.
+        A clean workplace, a safe environment and the right people make
+        everyday work easier.
       </p>
 
       <p>
-        SATYA Facility Services Pvt. Ltd. brings professional cleaning,
-        housekeeping, security, patient care and manpower support together
-        under one roof. We help workplaces and healthcare environments stay
-        clean, secure and well-managed with services built around their
-        everyday needs.
+        SATYA FACILITY SERVICES PVT. LTD. provides housekeeping, cleaning,
+        security, patient care, gardening, driver and manpower services under
+        one roof.
       </p>
 
       <p>
-        From maintaining your space to supporting the people in it, we take
-        care of the essentials that make everyday life and work run smoothly.
+        We help offices, hospitals, commercial buildings and other workplaces
+        with their daily cleaning, safety and staff needs.
+      </p>
+
+      <p>
+        Our aim is simple: to make your daily work easier by taking care of
+        these important tasks.
       </p>
 
       <div className="intro-points">
         <span>
-          <CheckCircle2 /> Professional service
+          <CheckCircle2 /> Trained staff
         </span>
         <span>
-          <CheckCircle2 /> Support that fits your needs
+          <CheckCircle2 /> Services based on your needs
         </span>
         <span>
-          <CheckCircle2 /> People-first service
+          <CheckCircle2 /> Careful and responsible work
         </span>
         <span>
-          <CheckCircle2 /> One reliable service partner
+          <CheckCircle2 /> One team for multiple services
         </span>
       </div>
 
@@ -142,16 +144,14 @@ export default function Home() {
               <span /> THE SATYA DIFFERENCE
             </div>
             <h2>
-              The Difference Is
+              Why Choose SATYA
               <br />
-              <em>in How We Deliver.</em>
+              <em>FACILITY SERVICES PVT. LTD.?</em>
             </h2>
             <p>
-              A well-managed facility takes more than people on-site. It takes
-              accountability, organised operations and consistent service
-              standards. At SATYA Facility Services Pvt. Ltd. we bring the
-              people, processes and expertise together to keep your facility
-              running at its best.
+              Taking care of a building or workplace needs the right people
+              and regular attention. We make sure our staff understands their
+              duties and completes their work properly.
             </p>
             <Link className="btn btn-lime" href="/about">
               Discover the SATYA Difference <ArrowUpRight size={17} />
@@ -161,37 +161,37 @@ export default function Home() {
             <article>
               <span>01</span>
               <ShieldCheck />
-              <h3>The right people for the job</h3>
+              <h3>Trained People for Every Job</h3>
               <p>
-                Trained, verified personnel deliver dependable security,
-                housekeeping and manpower support for your facility.
+                Trained staff for security, housekeeping and other roles based
+                on your needs.
               </p>
             </article>
             <article>
               <span>02</span>
               <ClipboardCheck />
-              <h3>Standards that show in every space</h3>
+              <h3>Clean Spaces Every Day</h3>
               <p>
-                Planned routines, effective cleaning methods and safe practices
-                keep your premises consistently well-maintained.
+                Regular cleaning schedules keep floors, glass and workspaces
+                clean.
               </p>
             </article>
             <article>
               <span>03</span>
               <Sparkles />
-              <h3>Quality you can count on</h3>
+              <h3>Work Done the Right Way</h3>
               <p>
-                Regular monitoring and careful execution uphold our
-                housekeeping, security and cleaning standards.
+                We regularly check our team's work across cleaning, security
+                and other services.
               </p>
             </article>
             <article>
               <span>04</span>
               <HeartHandshake />
-              <h3>Multiple services. One point of responsibility.</h3>
+              <h3>All Important Services in One Place</h3>
               <p>
-                Bring security, specialist cleaning, patient care and manpower
-                together with one reliable service partner.
+                Security, housekeeping, patient care, gardening, driver and
+                manpower services under one roof.
               </p>
             </article>
           </ScrollReveal>
@@ -202,17 +202,18 @@ export default function Home() {
           <div className="section-heading">
             <div>
               <div className="eyebrow">
-                <span /> COMPLETE FACILITY SOLUTIONS.
+                <span /> OUR SERVICES
               </div>
               <h2>
-                <em>ONE PROFESSIONAL TEAM.</em>
+                Complete Facility Services.
+                <br />
+                <em>One Team.</em>
               </h2>
             </div>
             <p>
-              From maintaining clean and organised premises to providing
-              dependable security and personal care assistance, SATYA brings
-              essential facility services together to support the smooth
-              functioning of your space.
+              From keeping your workplace clean to providing security guards,
+              patient care staff and other workers, SATYA FACILITY SERVICES
+              PVT. LTD. helps you manage your daily facility needs.
             </p>
           </div>
           <div className="services-grid">
@@ -234,10 +235,10 @@ export default function Home() {
             <ServiceCard
               service={services[2]}
               index={2}
-              title="Patient Care Services"
-              tagline="Personal Care. Professional Assistance."
-              description={<>Our <strong>home patient care</strong>, <strong>General Duty Assistant</strong> and <strong>elderly caretaker services</strong> support everyday care.</>}
-              cta="Explore Patient Care"
+              title="Gardening & Landscaping Services"
+              tagline="Green Spaces Need Regular Care."
+              description="Our gardening and landscaping team cares for lawns and outdoor green spaces."
+              cta="Explore Gardening Services"
             />
           </div>
           <div className="services-explore">
@@ -255,51 +256,48 @@ export default function Home() {
                 <span /> HOW WE WORK
               </div>
               <h2>
-                A clear approach.
+                Simple Steps.
                 <br />
-                <em>Better care.</em>
+                <em>Proper Service.</em>
               </h2>
             </div>
             <p>
-              At SATYA Facility, we understand your needs, plan the right
-              services and work to keep your premises clean, safe and
-              well-maintained.
+              At SATYA FACILITY SERVICES PVT. LTD., we first understand what
+              you need and then plan the right services and staff for your
+              workplace.
             </p>
           </div>
           <div className="process-grid">
             <article>
               <MapPin />
-              <h3>Understand your needs</h3>
+              <h3>We Understand Your Needs</h3>
               <p>
-                We learn about your premises and daily requirements to recommend
-                the right cleaning, security and care services.
+                We learn about your workplace, the work that needs to be done
+                and the type of staff you require.
               </p>
             </article>
             <article>
               <Users />
-              <h3>Plan the right support</h3>
+              <h3>We Plan the Services</h3>
               <p>
-                We assign trained staff for your requirements, from
-                <strong> Commercial Cleaning Services</strong> and
-                <strong> Security Guard Services</strong> to
-                <strong> General Duty Assistant Services</strong>.
+                We select the right staff and services for your needs, whether
+                you require cleaning, security or patient care support.
               </p>
             </article>
             <article>
               <ClipboardCheck />
-              <h3>Set clear service standards</h3>
+              <h3>We Set the Work Schedule</h3>
               <p>
-                We create simple schedules and routines for cleaning,
-                housekeeping and security to ensure your space is cared for
-                properly.
+                We set staff duties, working hours and daily tasks so everyone
+                knows what they need to do.
               </p>
             </article>
             <article>
               <Star />
-              <h3>Maintain service quality</h3>
+              <h3>We Check the Work Regularly</h3>
               <p>
-                We regularly review our work to keep services consistent and
-                your premises clean, safe and comfortable.
+                We check services regularly to make sure the work is done
+                properly and your requirements are met.
               </p>
             </article>
           </div>
@@ -316,20 +314,21 @@ export default function Home() {
         </div>
         <div className="visual-banner-overlay" />
         <div className="container visual-banner-content">
-          <span className="eyebrow light">THE PEOPLE BEHIND THE PROMISE</span>
+          <span className="eyebrow light">OUR TEAM</span>
           <h2>
-            Great spaces begin with
+            Good Work Starts with
             <br />
-            <em>people who care.</em>
+            <em>Good People.</em>
           </h2>
           <p>
-            Behind every clean, safe and comfortable space is a team that takes
-            pride in its work. From housekeeping and security to patient care,
-            our trained professionals bring dedication, reliability and care to
-            every service they provide.
+            Our team is the most important part of our services. From
+            housekeeping and security to patient care, every staff member plays
+            an important role in keeping your workplace clean, safe and
+            comfortable. We make sure our staff understands their duties and
+            treats every workplace and person with care and respect.
           </p>
           <Link className="btn btn-lime" href="/team">
-            Meet our service teams <ArrowUpRight size={17} />
+            Meet Our Team <ArrowUpRight size={17} />
           </Link>
         </div>
       </section>
@@ -383,16 +382,18 @@ export default function Home() {
           <div className="section-heading">
             <div>
               <div className="eyebrow">
-                <span /> CLIENT EXPERIENCES
+                <span /> CLIENT REVIEWS
               </div>
               <h2>
-                Trusted Partnerships.
+                What Our Clients
                 <br />
-                <em>Meaningful Experiences.</em>
+                <em>Say About Us.</em>
               </h2>
             </div>
             <p className="testimonials-intro">
-              We value every perspective and believe that genuine feedback helps us build stronger relationships and deliver better experiences.
+              We value the people and businesses we work with. Their feedback
+              helps us understand what we are doing well and where we can
+              improve.
             </p>
             <Link className="btn btn-dark testimonials-read-all" href="/reviews">
               Read all <ArrowUpRight size={17} />
@@ -419,19 +420,18 @@ export default function Home() {
         <div className="container coverage-inner">
           <div>
             <div className="eyebrow light">
-              <span /> SERVICE PRESENCE
+              <span /> SERVICE LOCATIONS
             </div>
             <h2>
-              A Strong Presence.
+              Our Services
               <br />
-              <em>Support Within Reach.</em>
+              <em>Across the Tricity.</em>
             </h2>
             <p>
-              SATYA Facility provides reliable cleaning, security and care
-              services across the Tricity and nearby areas. Our local presence
-              helps us deliver the right support to businesses and healthcare
-              facilities. Our network extends across the Tricity and nearby
-              regions, bringing support closer to you.
+              SATYA FACILITY SERVICES PVT. LTD. provides cleaning, security,
+              housekeeping and care services across the Tricity and nearby
+              areas. We work with businesses, offices, hospitals and other
+              workplaces to meet their daily service needs.
             </p>
           </div>
           <div className="coverage-places">

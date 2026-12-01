@@ -50,7 +50,7 @@ const roles = [
     name: "Training & Supervision",
     description:
       "A focus on proper techniques, daily schedules, cleaning materials and safety precautions.",
-    href: "/services/housekeeping-staff-training",
+    href: "/services/housekeeping-services",
     Icon: GraduationCap,
   },
 ];

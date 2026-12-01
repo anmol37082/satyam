@@ -12,18 +12,18 @@ import {
 
 const clientSectors = [
   {
-    title: "Healthcare & hospitals",
-    description: "Patient Care Services and General Duty Assistant Services that support healthcare teams and provide attentive care to patients.",
+    title: "Hospitals & Healthcare Centres",
+    description: "We provide patient care staff and General Duty Assistants (GDAs) to help patients with their daily needs and support hospital teams.",
     icon: HeartHandshake,
   },
   {
-    title: "Offices & workplaces",
-    description: "Commercial Cleaning Services and Professional Security Services to keep workplaces clean, organised and secure.",
+    title: "Offices & Workplaces",
+    description: "We provide office cleaning, housekeeping and security guard services to help keep workplaces clean, safe and organised.",
     icon: Building2,
   },
   {
-    title: "Shared spaces & facilities",
-    description: "House Cleaning Services, Glass Cleaning Services and security support to maintain clean, welcoming and well-protected spaces.",
+    title: "Commercial Buildings & Shared Spaces",
+    description: "We provide cleaning, glass cleaning, housekeeping and security services to help maintain clean and safe common areas and commercial buildings.",
     icon: ShieldCheck,
   },
 ];
@@ -44,16 +44,16 @@ export default function About() {
             <span /> ABOUT SATYA
           </div>
           <h1>
-            Caring for Every Space.
+            Taking Care of Every
             <br />
-            <em>Valuing Every Life.</em>
+            <em>Space and Every Person.</em>
           </h1>
           <p>
-            At SATYA, we believe every space deserves the right care and every
-            individual deserves attention and respect. From security and
-            housekeeping to patient care, gardening and cleaning, our trained
-            professionals bring reliability, dedication and compassion to every
-            environment.
+            Every workplace needs proper care, and every person deserves
+            respect and attention. SATYA FACILITY SERVICES PVT. LTD. provides
+            housekeeping, security, patient care, gardening and cleaning
+            services. Our trained staff works to keep your surroundings clean,
+            safe and comfortable.
           </p>
         </div>
       </section>
@@ -82,36 +82,36 @@ export default function About() {
           </div>
           <div className="intro-copy">
             <div className="eyebrow">
-              <span /> WHO WE ARE
+              <span /> INTRODUCTION
             </div>
             <h2>
-              <em>The care behind every</em>
+              <em>Taking Care of the</em>
               <br />
-              well-managed space.
+              Spaces That Matter.
             </h2>
             <div className="intro-heading-line" />
             <p className="lead">
-              A well-managed space is more than what you see. It's the comfort
-              of a clean environment, the confidence of reliable security and
-              the reassurance of having the right care when it matters.
+              A clean workplace, a safe environment and the right people make
+              everyday work easier.
             </p>
             <p>
-              SATYA Facility Services Pvt. Ltd. brings professional cleaning,
-              housekeeping, security, patient care and manpower support
-              together under one roof. We help workplaces and healthcare
-              environments stay clean, secure and well-managed with services
-              built around their everyday needs.
+              SATYA FACILITY SERVICES PVT. LTD. provides housekeeping,
+              cleaning, security, patient care, gardening, driver and manpower
+              services under one roof.
             </p>
             <p>
-              From maintaining your space to supporting the people in it, we
-              take care of the essentials that make everyday life and work run
-              smoothly.
+              We help offices, hospitals, commercial buildings and other
+              workplaces with their daily cleaning, safety and staff needs.
+            </p>
+            <p>
+              Our aim is simple: to make your daily work easier by taking care
+              of these important tasks.
             </p>
             <div className="intro-points">
-              <span><CheckCircle2 /> Professional service</span>
-              <span><CheckCircle2 /> Support that fits your needs</span>
-              <span><CheckCircle2 /> People-first service</span>
-              <span><CheckCircle2 /> One reliable service partner</span>
+              <span><CheckCircle2 /> Trained staff</span>
+              <span><CheckCircle2 /> Services based on your needs</span>
+              <span><CheckCircle2 /> Careful and responsible work</span>
+              <span><CheckCircle2 /> One team for multiple services</span>
             </div>
             <div className="intro-bottom">
               <Link className="text-link" href="/services">
@@ -126,17 +126,18 @@ export default function About() {
           <div className="section-heading">
             <div>
               <div className="eyebrow">
-                <span /> SECTORS WE SUPPORT
+                <span /> SECTORS WE SERVE
               </div>
               <h2>
-                Spaces that deserve
+                Services for Different
                 <br />
-                <em>better care.</em>
+                <em>Workplaces.</em>
               </h2>
             </div>
             <p>
-              Reliable cleaning, security and care services for the places
-              where people live, work and receive care.
+              Every workplace has different needs. We provide cleaning,
+              security and care services to help different businesses and
+              organisations manage their daily work.
             </p>
           </div>
           <div className="client-list-grid">
@@ -167,8 +168,7 @@ export default function About() {
               </h2>
             </div>
             <p>
-              The values reflected in the way SATYA presents its services and
-              people.
+              The mission, vision and values that guide our work and service.
             </p>
           </div>
           <div className="values-grid">
@@ -177,11 +177,10 @@ export default function About() {
               <span className="guide-card-icon"><Target /></span>
               <h3>Our mission</h3>
               <p>
-                To make everyday spaces better through reliable facility and
-                care services. From <strong>Cleaning Services</strong> and
-                <strong> Professional Security Services</strong> to
-                <strong> Patient Care Services</strong>, we focus on quality
-                work, trained teams and the comfort of the people we serve.
+                Our mission is to make workplaces cleaner, safer and easier to
+                manage. We provide housekeeping, cleaning, security and patient
+                care services with trained staff and proper attention to daily
+                needs.
               </p>
             </article>
             <article className="guide-card">
@@ -189,10 +188,9 @@ export default function About() {
               <span className="guide-card-icon"><Eye /></span>
               <h3>Our vision</h3>
               <p>
-                To become a trusted name in facility management and care by
-                setting higher standards for cleanliness, safety and service.
-                We aim to create environments where people feel secure,
-                supported and comfortable every day.
+                Our vision is to become a trusted name in facility management
+                and care services. We want to help more businesses and
+                organisations maintain clean, safe and comfortable spaces.
               </p>
             </article>
             <article className="guide-card">
@@ -200,11 +198,10 @@ export default function About() {
               <span className="guide-card-icon"><HeartHandshake /></span>
               <h3>Our values</h3>
               <p>
-                We believe good service begins with respect, responsibility and
-                genuine care. Whether providing <strong>Home Care Services</strong>,
-                <strong> Commercial Cleaning Services</strong> or security
-                support, we value honesty, professionalism and the trust people
-                place in us.
+                We believe in doing our work honestly, treating people with
+                respect and taking responsibility for every task. We want our
+                clients to feel confident about the services they receive from
+                us.
               </p>
             </article>
           </div>
@@ -218,26 +215,26 @@ export default function About() {
               <span /> WHAT YOU CAN EXPECT
             </div>
             <h2>
-              Our promise is in
+              What We Bring to
               <br />
-              <em>every service.</em>
+              <em>Every Workplace.</em>
             </h2>
           </div>
           <div className="promise-list">
             <p>
-              <CheckCircle2 /> Trained & verified staff
+              <CheckCircle2 /> Trained and verified staff
             </p>
             <p>
-              <CheckCircle2 /> Consistent quality in every service
+              <CheckCircle2 /> Regular checks on work quality
             </p>
             <p>
-              <CheckCircle2 /> Reliable cleaning, security and care teams
+              <CheckCircle2 /> Proper cleaning and security support
             </p>
             <p>
-              <CheckCircle2 /> Uniformed and well-prepared professionals
+              <CheckCircle2 /> Staff in clean and proper uniforms
             </p>
             <p>
-              <CheckCircle2 /> Timely support tailored to your needs
+              <CheckCircle2 /> Services planned according to your needs
             </p>
           </div>
         </div>

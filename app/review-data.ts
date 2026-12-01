@@ -2,61 +2,61 @@ export const reviews = [
   {
     service: "Housekeeping",
     quote:
-      "SATYA Facility has made managing our premises much easier. Their team is professional, responsive and takes care of our requirements with consistency. We appreciate their commitment to keeping our workplace clean, safe and well-maintained.",
+      "SATYA FACILITY SERVICES PVT. LTD. has made managing our premises much easier. Their team understands our needs and takes care of the workplace cleaning regularly. We are happy with their work and support.",
     organization: "Mahindra & Mahindra, Mohali",
   },
   {
     service: "Housekeeping",
     quote:
-      "We are happy with the housekeeping services provided by SATYA Facility. The staff is punctual, polite and attentive to our needs. Their regular cleaning and upkeep have helped us maintain a clean and comfortable environment.",
+      "We are happy with the housekeeping services provided by SATYA FACILITY SERVICES PVT. LTD. The staff comes on time, behaves politely and takes care of the cleaning work properly. Our surroundings are now much cleaner and more comfortable.",
     organization: "Max Super Speciality Hospital",
   },
   {
-    service: "Patient care",
+    service: "Patient Care",
     quote:
-      "The patient care team has been supportive and attentive throughout. Their caring approach and willingness to help have made daily care easier for our family. We truly appreciate the support and dedication of the team.",
+      "The patient care team has been very helpful and caring. They understand the needs of patients and provide support whenever required. Their help has made daily care much easier for our family.",
     organization: "Alchemist Hospital, Derabassi",
   },
   {
-    service: "Landscaping & gardening",
+    service: "Gardening & Landscaping",
     quote:
-      "The gardening and landscaping team has done a great job of maintaining our outdoor spaces. Their staff is cooperative, knowledgeable and attentive to our requirements. We appreciate their efforts in keeping the surroundings neat and well-maintained.",
+      "The gardening team has done a good job of looking after our outdoor spaces. The staff is helpful, understands our needs and keeps the surroundings neat and green. We are happy with their work.",
     organization: "GreenVista Commercial Estates",
   },
   {
     service: "Housekeeping",
     quote:
-      "SATYA Facility has helped us maintain a clean and presentable showroom for our customers. The housekeeping team is well-coordinated, punctual and responsive to our needs. We appreciate their consistent efforts.",
+      "SATYA FACILITY SERVICES PVT. LTD. has helped us keep our showroom clean and presentable. The housekeeping staff comes on time, works properly and takes care of our cleaning needs. We appreciate their regular support.",
     organization: "DrivePoint Automobiles",
   },
   {
     service: "Housekeeping",
     quote:
-      "We are satisfied with the housekeeping services provided by SATYA Facility. Their staff is punctual, professional and attentive to maintaining a clean and orderly workplace. Their support has been valuable to our daily operations.",
+      "We are happy with the housekeeping services provided by SATYA FACILITY SERVICES PVT. LTD. The staff is punctual and takes proper care of workplace cleanliness. Their regular support has made daily work easier for us.",
     organization: "Horizon Financial Services",
   },
   {
     service: "Housekeeping",
     quote:
-      "Managing our workplace has become much easier with SATYA Facility. Their team is responsive, organised and committed to maintaining a clean and comfortable office environment. We are pleased with their service.",
+      "Managing our workplace has become easier with SATYA FACILITY SERVICES PVT. LTD. Their team takes care of regular cleaning and keeps the office neat and comfortable. We are satisfied with their services.",
     organization: "NorthStar Business Solutions",
   },
   {
     service: "Housekeeping",
     quote:
-      "The housekeeping team has been doing a commendable job of maintaining cleanliness across our campus. Their staff is cooperative, punctual and attentive to the needs of our students and faculty.",
+      "The housekeeping team does a good job of keeping our campus clean. The staff is helpful, comes on time and takes care of the cleaning needs of our students and teachers.",
     organization: "Greenfield International School",
   },
   {
     service: "Housekeeping",
     quote:
-      "SATYA Facility has been reliable in managing our housekeeping requirements. Their team follows a consistent work schedule and ensures that our workplace remains clean and organised. We appreciate their commitment.",
+      "SATYA FACILITY SERVICES PVT. LTD. takes good care of our housekeeping needs. Their team follows a regular cleaning schedule and makes sure our workplace stays clean and organised. We are happy with their services.",
     organization: "Apex Industrial Components",
   },
   {
     service: "Housekeeping",
     quote:
-      "The housekeeping staff has helped us maintain a pleasant shopping environment for our customers. Their team is polite, responsive and always ready to assist. We appreciate their efforts in keeping our premises clean.",
+      "The housekeeping staff helps us keep our shopping area clean and welcoming for customers. The team is polite, helpful and takes care of the premises regularly. We appreciate their efforts.",
     organization: "CitySquare Retail Centre",
   },
 ];

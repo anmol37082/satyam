@@ -17,15 +17,14 @@ export default function Services() {
             <span /> OUR SERVICES
           </div>
           <h1>
-            Every service.
+            Complete Facility Services.
             <br />
-            <em>One commitment.</em>
+            <em>One Team.</em>
           </h1>
           <p>
-            SATYA brings security, housekeeping, patient care, gardening and
-            specialist cleaning together in one integrated facility support
-            plan, delivered by trained teams for workplaces, healthcare
-            facilities and shared spaces.
+            From keeping your workplace clean to providing security guards,
+            patient care staff and other workers, SATYA FACILITY SERVICES PVT.
+            LTD. helps you manage your daily facility needs.
           </p>
         </div>
       </section>
@@ -37,16 +36,15 @@ export default function Services() {
                 <span /> OUR SERVICE PORTFOLIO
               </div>
               <h2>
-                COMPLETE FACILITY SOLUTIONS.
+                COMPLETE FACILITY SERVICES.
                 <br />
-                <em>ONE PROFESSIONAL TEAM.</em>
+                <em>ONE TEAM.</em>
               </h2>
             </div>
             <p>
-              From maintaining clean and organised premises to providing
-              dependable security and personal care assistance, SATYA brings
-              essential facility services together to support the smooth
-              functioning of your space.
+              From keeping your workplace clean to providing security guards,
+              patient care staff and other workers, SATYA FACILITY SERVICES
+              PVT. LTD. helps you manage your daily facility needs.
             </p>
           </div>
           <div className="services-grid service-directory-grid">
@@ -65,9 +63,11 @@ export default function Services() {
                     ? "Explore Security Services"
                     : s.slug === "housekeeping-services"
                       ? "Explore Cleaning Services"
-                      : s.slug === "patient-care-services"
-                        ? "Explore Patient Care"
-                        : undefined
+                      : s.slug === "gardening-landscaping"
+                        ? "Explore Gardening Services"
+                        : s.slug === "patient-care-services"
+                          ? "Explore Patient Care"
+                          : undefined
                 }
               />
             ))}

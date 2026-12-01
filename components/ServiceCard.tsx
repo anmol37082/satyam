@@ -57,11 +57,6 @@ export default function ServiceCard({
       </span>
       <div className="service-card-content">
         <h3>{title ?? service.name}</h3>
-        {(tagline ?? service.tagline) && (
-          <strong className="service-card-tagline">
-            {tagline ?? service.tagline}
-          </strong>
-        )}
         <p>{description ?? service.short}</p>
         <span className="service-card-cta">
           {cta ?? `Explore ${title ?? service.name}`} <ArrowRight size={16} />

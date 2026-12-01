@@ -5,8 +5,8 @@ export default function ReviewsPage() {
     <section className="section reviews-page">
       <div className="container">
         <div className="reviews-page-heading">
-          <h1>Trusted Partnerships. Meaningful Experiences.</h1>
-          <p>We value every perspective and believe that genuine feedback helps us build stronger relationships and deliver better experiences.</p>
+          <h1>What Our Clients Say About Us.</h1>
+          <p>We value the people and businesses we work with. Their feedback helps us understand what we are doing well and where we can improve.</p>
         </div>
         <div className="testimonials-grid">
           {reviews.map((review, index) => (
