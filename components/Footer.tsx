@@ -151,7 +151,7 @@ export default function Footer() {
 
               <a
                 className="footer-contact-item"
-                href="tel:+919815088606"
+                href={`tel:+91${contact.phone1}`}
               >
                 <span className="footer-contact-icon">
                   <Phone />
@@ -161,12 +161,22 @@ export default function Footer() {
 
               <a
                 className="footer-contact-item"
-                href="tel:+917717440566"
+                href={`tel:+91${contact.phone2}`}
               >
                 <span className="footer-contact-icon">
                   <Phone />
                 </span>
                 <p>{contact.phone2}</p>
+              </a>
+
+              <a
+                className="footer-contact-item"
+                href={`tel:+91${contact.landline}`}
+              >
+                <span className="footer-contact-icon">
+                  <Phone />
+                </span>
+                <p>+91 172 434 3826</p>
               </a>
 
               <a

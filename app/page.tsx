@@ -248,6 +248,45 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <section className="trusted-brands-section" aria-label="Trusted brands">
+        <div className="container trusted-brands-heading">
+          <h2 className="trusted-brands-title">
+            Trusted <span>Brands</span>
+          </h2>
+        </div>
+        <div className="trusted-brands-viewport">
+          <div className="trusted-brands-track">
+            {[0, 1].map((copy) => (
+              <div
+                className="trusted-brands-group"
+                aria-hidden={copy === 1 ? "true" : undefined}
+                key={copy}
+              >
+                {Array.from({ length: 10 }, (_, index) => (
+                  <div
+                    className={`trusted-brand-logo trusted-brand-logo-${index + 1}`}
+                    role="img"
+                    aria-label={[
+                      "Nexora Tech",
+                      "Zenith Air Airline",
+                      "Fruvia Food",
+                      "Bolt Motors Cars",
+                      "Aurum Bank",
+                      "Pulse Fit Sports",
+                      "Lumo Fashion",
+                      "Orbit Media",
+                      "Terra Energy",
+                      "Cloudy Cloud",
+                    ][index]}
+                    key={index}
+                  >
+                  </div>
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
       <section className="process-section section">
         <div className="container">
           <div className="section-heading">
@@ -368,7 +407,7 @@ export default function Home() {
             </Link>
             <Link href="/gallery" className="preview-tile">
               <Image
-                src="/gallery/008.webp"
+                src="/gallery/013.webp"
                 alt="SATYA facility services gallery image"
                 fill
                 sizes="30vw"

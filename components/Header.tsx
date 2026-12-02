@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { Menu, X, Phone, ArrowUpRight, Mail } from "lucide-react";
+import { contact } from "@/lib/data";
 const nav = [
   ["Home", "/"],
   ["About", "/about"],
@@ -48,8 +49,8 @@ export default function Header() {
                 {n}
               </Link>
             ))}
-            <a className="mobile-nav-phone" href="tel:+919815088606" onClick={() => setOpen(false)}>
-              <Phone size={16} /> +91 98150 88606
+            <a className="mobile-nav-phone" href={`tel:+91${contact.phone1}`} onClick={() => setOpen(false)}>
+              <Phone size={16} /> +91 {contact.phone1}
             </a>
             <Link
               className="nav-cta"

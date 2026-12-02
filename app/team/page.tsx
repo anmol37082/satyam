@@ -14,42 +14,42 @@ const roles = [
   {
     name: "Security Professionals",
     description:
-      "Male and female security guards supporting safer premises, surveillance and site requirements.",
+      "Male and female security guards help protect your premises, monitor entry and exit points and manage site security requirements. Our Professional Security Services include trained guards for offices, commercial spaces and other establishments. We also provide Security Guard Services in Chandigarh and Corporate Security Services in Chandigarh.",
     href: "/services/security-services",
     Icon: ShieldCheck,
   },
   {
     name: "Housekeeping Teams",
     description:
-      "Uniformed and trained professionals focused on clean, organised and hygienic environments.",
+      "Trained housekeeping staff keep workplaces and commercial spaces clean, neat and hygienic. Our Best Housekeeping Services cover daily cleaning and maintenance requirements, including House Cleaning Services and Commercial Cleaning Services, depending on site needs.",
     href: "/services/housekeeping-services",
     Icon: Sparkles,
   },
   {
     name: "Patient Care Attendants",
     description:
-      "Compassionate assistance with personal care, daily activities and companionship.",
+      "Staff assist patients and elderly people with everyday care needs, personal assistance and daily activities. Our Home Patient Care Services, Elderly Caretaker Service and Home Healthcare Services provide support and assistance at home.",
     href: "/services/patient-care-services",
     Icon: HeartHandshake,
   },
   {
     name: "Cleaning Specialists",
     description:
-      "Team members supporting glass cleaning and single-disc machine floor care.",
+      "Trained cleaning staff support specific cleaning requirements in residential and commercial spaces. Services include Glass Cleaning Services, floor cleaning using single-disc machines and other specialist work, as well as Professional Home Cleaning Services and Deep Home Cleaning Services as required.",
     href: "/services",
     Icon: Users,
   },
   {
     name: "Gardening & Site Support",
     description:
-      "People who help care for green spaces and the everyday appearance of a facility.",
+      "Our gardening team maintains gardens, plants and green spaces while keeping the surroundings neat and presentable. The team supports regular care and maintenance of outdoor areas at residential, commercial and institutional sites.",
     href: "/services/gardening-landscaping",
     Icon: Users,
   },
   {
     name: "Training & Supervision",
     description:
-      "A focus on proper techniques, daily schedules, cleaning materials and safety precautions.",
+      "Proper training and regular supervision help our staff perform their duties correctly. Housekeeping staff training covers cleaning methods, use of cleaning materials, daily work schedules and safety precautions, with a focus on staff discipline, work quality and proper site management.",
     href: "/services/housekeeping-services",
     Icon: GraduationCap,
   },
@@ -72,15 +72,16 @@ export default function Team() {
             <span /> OUR PEOPLE
           </div>
           <h1>
-            People make
+            People Make
             <br />
-            <em>the difference.</em>
+            <em>The real difference.</em>
           </h1>
           <p>
-            Behind every clean, safe and welcoming space at SATYA is a trained
-            and verified team — uniformed security guards, housekeeping
-            professionals, patient care attendants and cleaning specialists who
-            take genuine pride in their work.
+            At SATYA FACILITY SERVICES PVT. LTD., our trained and verified
+            staff include security guards, housekeeping teams, patient care
+            attendants and cleaning staff. Each person understands their role
+            and works responsibly to keep your spaces clean, safe and
+            well-managed.
           </p>
         </div>
       </section>
@@ -90,26 +91,25 @@ export default function Team() {
           <div className="team-intro">
             <div>
               <div className="eyebrow">
-                <span /> THE PEOPLE OF SATYA
+                <span /> THE PEOPLE BEHIND SATYA
               </div>
               <h2>
-                Professional teams.
+                Skilled people.
                 <br />
-                <em>Human touch.</em>
+                <em>Care in every task.</em>
               </h2>
               <p className="lead">
-                Our people are at the heart of the services we provide.
+                Our team is the strength behind every service we provide.
               </p>
               <p>
-                From security and housekeeping to patient care and specialist
-                cleaning, SATYA’s service portfolio depends on people who
-                understand their responsibilities and take pride in
-                professional presentation.
+                From security and housekeeping to patient care and specialised
+                cleaning, our staff work with clear responsibilities and focus
+                on doing their jobs well.
               </p>
               <p>
-                Our brochure highlights trained and verified staff, uniformed
-                professionals, strict supervision and housekeeping staff
-                training.
+                We provide trained and verified staff, proper uniforms, regular
+                supervision and staff training to maintain good service
+                standards at every workplace.
               </p>
               <Link className="text-link" href="/contact">
                 Talk to our team <ArrowUpRight size={17} />
@@ -128,17 +128,21 @@ export default function Team() {
           <div className="section-heading team-roles-heading">
             <div>
               <div className="eyebrow">
-                <span /> OUR SERVICE TEAMS
+                <span /> Our Team
               </div>
               <h2>
-                Different roles.
+                Dedicated teams.
                 <br />
-                <em>One shared standard.</em>
+                <em>Everyday support.</em>
               </h2>
             </div>
             <p>
-              Explore the teams and responsibilities represented across
-              SATYA’s service portfolio.
+              Different roles. One standard of service.
+              <br />
+              <br />
+              Every facility has different needs. We provide trained staff for
+              different responsibilities, helping businesses, hospitals,
+              offices and other establishments manage their daily requirements.
             </p>
           </div>
 
@@ -160,11 +164,7 @@ export default function Team() {
             ))}
           </div>
 
-          <p className="team-disclaimer">
-            Individual employee names and portraits were not included in the
-            supplied brochures. This page therefore presents service-team roles
-            rather than inventing staff identities.
-          </p>
+
         </div>
       </section>
 

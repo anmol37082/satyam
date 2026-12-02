@@ -31,8 +31,8 @@ npm start
 
 ## Notes
 - Company details and service descriptions are based on the 16 SATYA brochures supplied with the project.
-- Phone: 9815088606 / 7717440566
-- Email: satyafacility8@gmail.com
+- Phone: 8699475996 / 9815088606
+- Email: satyafacility19@gmail.com
 - Address: Plot No. 775, JLPL, Sector 82, Mohali, Punjab, India
 - Brochure service areas: Mohali, Kharar, Zirakpur and Panchkula
 - Individual team member names were not present in the brochures, so the Team page describes service roles instead of inventing employee profiles.

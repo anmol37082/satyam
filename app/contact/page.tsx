@@ -1,6 +1,5 @@
 "use client";
 import Image from "next/image";
-import { useState } from "react";
 import {
   MapPin,
   Phone,
@@ -8,11 +7,9 @@ import {
   Clock3,
   ArrowUpRight,
   Send,
-  CheckCircle2,
 } from "lucide-react";
 import { contact } from "@/lib/data";
 export default function Contact() {
-  const [sent, setSent] = useState(false);
   return (
     <>
       <section className="page-hero page-hero-photo">
@@ -29,15 +26,15 @@ export default function Contact() {
             <span /> CONTACT SATYA
           </div>
           <h1>
-            Let’s talk about
+            Let’s understand
             <br />
-            <em>your space.</em>
+            <em>your requirements.</em>
           </h1>
           <p>
-            Tell us what your facility needs — security, housekeeping, patient
-            care, gardening or specialist cleaning — and our trained teams will
-            be happy to start a conversation and plan the right support with
-            you.
+            Every facility has different needs. Whether you need security,
+            housekeeping, patient care, gardening or specialist cleaning
+            services, share your requirements with us. Our team will help you
+            find the right support for your facility.
           </p>
         </div>
       </section>
@@ -45,15 +42,16 @@ export default function Contact() {
         <div className="container contact-grid">
           <div>
             <div className="eyebrow">
-              <span /> GET IN TOUCH
+              <span /> LET’S GET IN TOUCH
             </div>
             <h2>
               We’re just a<br />
               <em>conversation away.</em>
             </h2>
             <p className="lead">
-              Reach out for service enquiries, site requirements or a complete
-              facility support discussion.
+              Have a service enquiry or need facility support for your site?
+              Get in touch with our team. We’ll be happy to understand your
+              requirements and discuss how we can help.
             </p>
             <div className="contact-cards">
               <a href={`tel:+91${contact.phone1}`}>
@@ -68,6 +66,13 @@ export default function Contact() {
                 <span>
                   <small>ALTERNATE NUMBER</small>
                   <b>+91 {contact.phone2}</b>
+                </span>
+              </a>
+              <a href={`tel:+91${contact.landline}`}>
+                <Phone />
+                <span>
+                  <small>LANDLINE</small>
+                  <b>+91 172 434 3826</b>
                 </span>
               </a>
               <a href={`mailto:${contact.email}`}>
@@ -86,7 +91,7 @@ export default function Contact() {
               </div>
             </div>
             <div className="contact-area">
-              <b>Service areas highlighted in our brochure</b>
+              <b>OUR SERVICE AREAS</b>
               <div>
                 <span>Mohali</span>
                 <span>Kharar</span>
@@ -103,7 +108,20 @@ export default function Contact() {
             className="contact-form"
             onSubmit={(e) => {
               e.preventDefault();
-              setSent(true);
+              const formData = new FormData(e.currentTarget);
+              const message = [
+                "Hello SATYA, I would like to enquire about your services.",
+                `Name: ${formData.get("name")}`,
+                `Phone: ${formData.get("phone")}`,
+                `Email: ${formData.get("email") || "Not provided"}`,
+                `Service: ${formData.get("service")}`,
+                `Requirement: ${formData.get("requirement") || "Not provided"}`,
+              ].join("\n");
+              window.open(
+                `https://wa.me/919815088606?text=${encodeURIComponent(message)}`,
+                "_blank",
+                "noopener,noreferrer",
+              );
             }}
           >
             <span className="form-kicker">START A CONVERSATION</span>
@@ -115,40 +133,36 @@ export default function Contact() {
             <div className="form-row">
               <label>
                 Your name
-                <input required placeholder="Full name" />
+                <input required name="name" placeholder="Full name" />
               </label>
               <label>
                 Phone number
-                <input required type="tel" placeholder="+91" />
+                <input required name="phone" type="tel" placeholder="+91" />
               </label>
             </div>
             <label>
               Email address
-              <input type="email" placeholder="you@example.com" />
+              <input name="email" type="email" placeholder="you@example.com" />
             </label>
             <label>
               Service you’re interested in
-              <select defaultValue="">
+              <select required name="service" defaultValue="">
                 <option value="" disabled>
                   Select a service
                 </option>
                 <option>Security Services</option>
-                <option>Housekeeping Services</option>
+                <option>Housekeeping &amp; Cleaning Services</option>
+                <option>Gardening &amp; Landscaping Services</option>
+                <option>Driver Services</option>
+                <option>Pantry Services</option>
+                <option>General Duty Assistant (GDA) Services</option>
                 <option>Patient Care Services</option>
-                <option>Gardening & Landscaping</option>
-                <option>Glass Cleaning Services</option>
-                <option>Single Disc Floor Cleaning</option>
-                <option>Housekeeping Staff Training</option>
-                <option>Uniforms & Manpower Supply</option>
-                <option>Office Cleaning Services</option>
-                <option>Hospitality Staff</option>
-                <option>Complete Facility Management</option>
-                <option>Other</option>
               </select>
             </label>
             <label>
               How can we help?
               <textarea
+                name="requirement"
                 rows={5}
                 placeholder="Tell us about your facility or requirement..."
               />
@@ -156,13 +170,6 @@ export default function Contact() {
             <button className="btn btn-dark" type="submit">
               Submit enquiry <Send size={16} />
             </button>
-            {sent && (
-              <p className="form-notice">
-                <CheckCircle2 /> This is a frontend-only enquiry preview. No
-                message was sent. Please call or email SATYA directly using the
-                details shown.
-              </p>
-            )}
             <small className="form-footnote">
               Frontend form preview — no backend or database connected.
             </small>

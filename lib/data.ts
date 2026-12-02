@@ -125,8 +125,9 @@ export const gallery = Array.from({ length: 50 }, (_, index) => index + 1)
   .filter((number) => !removedGalleryImages.has(String(number).padStart(3, "0")))
   .map((number) => `/gallery/${String(number).padStart(3, "0")}.webp`);
 export const contact = {
-  phone1: "9815088606",
-  phone2: "7717440566",
-  email: "satyafacility8@gmail.com",
+  phone1: "8699475996",
+  phone2: "9815088606",
+  landline: "1724343826",
+  email: "satyafacility19@gmail.com",
   address: "Plot No. 775, JLPL, Sector 82, Mohali, Punjab, India",
 };
