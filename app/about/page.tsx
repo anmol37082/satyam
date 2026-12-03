@@ -32,12 +32,10 @@ export default function About() {
   return (
     <>
       <section className="page-hero page-hero-photo">
-        <Image
-          src="/images/aboutintro.webp"
-          alt="Facility services team"
-          fill
-          priority
-        />
+        <picture className="page-hero-picture">
+          <source media="(max-width: 700px)" srcSet="/images/homeheromob(1).webp" />
+          <Image src="/images/homehero1.webp" alt="Facility services team" fill priority sizes="100vw" />
+        </picture>
         <div className="page-hero-shade" />
         <div className="container page-hero-content">
           <div className="eyebrow light">

@@ -343,14 +343,18 @@ export default function Home() {
         </div>
       </section>
       <section className="visual-banner">
-        <div className="visual-banner-image">
+        <picture className="visual-banner-image">
+          <source
+            media="(max-width: 700px)"
+            srcSet="/images/visualbannermob.webp"
+          />
           <Image
-            src="/images/satya-team-hero.png"
+            src="/images/satya-team-hero.webp"
             alt="Professional facility team"
             fill
             sizes="100vw"
           />
-        </div>
+        </picture>
         <div className="visual-banner-overlay" />
         <div className="container visual-banner-content">
           <span className="eyebrow light">OUR TEAM</span>

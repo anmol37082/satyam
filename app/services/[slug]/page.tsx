@@ -47,6 +47,19 @@ export default async function ServiceDetail({
   const otherServices = services
     .filter((item) => item.slug !== service.slug)
     .slice(0, 3);
+  const homeHeroBanners = [
+    "/images/homehero1.webp",
+    "/images/homehero2.webp",
+    "/images/homehero3.webp",
+    "/images/homehero4.webp",
+  ];
+  const mobileHeroBanners = [
+    "/images/homeheromob(1).webp",
+    "/images/homeheromob(2).webp",
+    "/images/homeheromob(3).webp",
+    "/images/homeheromob(4).webp",
+  ];
+  const serviceIndex = services.findIndex((item) => item.slug === service.slug);
   const servicePlanningSteps =
     service.slug === "security-services"
       ? [
@@ -232,14 +245,20 @@ export default async function ServiceDetail({
   return (
     <>
       <section className="page-hero service-detail-hero">
-        <Image
-          className="service-detail-hero-image"
-          src={serviceImages[service.slug]}
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-        />
+        <picture className="page-hero-picture">
+          <source
+            media="(max-width: 700px)"
+            srcSet={mobileHeroBanners[serviceIndex % mobileHeroBanners.length]}
+          />
+          <Image
+            className="service-detail-hero-image"
+            src={homeHeroBanners[serviceIndex % homeHeroBanners.length]}
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+          />
+        </picture>
         <div className="service-detail-hero-shade" aria-hidden="true" />
         <div className="container">
           <Link className="back-link" href="/services">

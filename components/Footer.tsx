@@ -77,7 +77,7 @@ export default function Footer() {
           <div className="footer-about">
             <Link href="/" className="footer-brand">
               <Image
-                src="/logo.png"
+                src="/logo.webp"
                 alt="SATYA Facility Services"
                 width={112}
                 height={112}

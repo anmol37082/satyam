@@ -25,14 +25,20 @@ export default function Gallery() {
   const [active, setActive] = useState<number | null>(null);
   return (
     <>
-      <section className="page-hero page-hero-photo">
-        <Image
-          src="/images/satya-team-hero.png"
-          alt="Facility services in action"
-          fill
-          priority
-          sizes="100vw"
-        />
+      <section className="page-hero page-hero-photo gallery-page-hero">
+        <picture className="page-hero-picture">
+          <source
+            media="(max-width: 700px)"
+            srcSet="/images/homeheromob(4).webp"
+          />
+          <Image
+            src="/images/homehero4.webp"
+            alt="Facility services in action"
+            fill
+            priority
+            sizes="100vw"
+          />
+        </picture>
         <div className="page-hero-shade" />
         <div className="container page-hero-content">
           <div className="eyebrow light">

@@ -5,12 +5,10 @@ export default function Services() {
   return (
     <>
       <section className="page-hero page-hero-photo">
-        <Image
-          src="/images/satya-team-hero.png"
-          alt="SATYA facility service team"
-          fill
-          priority
-        />
+        <picture className="page-hero-picture">
+          <source media="(max-width: 700px)" srcSet="/images/homeheromob(2).webp" />
+          <Image src="/images/homehero2.webp" alt="SATYA facility service team" fill priority sizes="100vw" />
+        </picture>
         <div className="page-hero-shade" />
         <div className="container page-hero-content">
           <div className="eyebrow light">

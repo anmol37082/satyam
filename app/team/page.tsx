@@ -59,13 +59,10 @@ export default function Team() {
   return (
     <>
       <section className="page-hero page-hero-photo">
-        <Image
-          src="/images/satya-team-hero.png"
-          alt="Professional facility service team"
-          fill
-          priority
-          sizes="100vw"
-        />
+        <picture className="page-hero-picture">
+          <source media="(max-width: 700px)" srcSet="/images/homeheromob(1).webp" />
+          <Image src="/images/homehero1.webp" alt="Professional facility service team" fill priority sizes="100vw" />
+        </picture>
         <div className="page-hero-shade" />
         <div className="container page-hero-content">
           <div className="eyebrow light">
@@ -117,7 +114,7 @@ export default function Team() {
             </div>
             <div className="team-image">
               <Image
-                src="/images/satya-team-hero.png"
+                src="/images/abouthero.webp"
                 alt="SATYA facility services professionals"
                 fill
                 sizes="(max-width: 700px) 100vw, 45vw"

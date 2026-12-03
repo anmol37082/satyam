@@ -41,7 +41,7 @@ export default function Header() {
             aria-label="SATYA Facility Services home"
             onClick={() => setOpen(false)}
           >
-            <Image src="/logo.png" alt="SATYA Facility Services" width={70} height={70} priority />
+            <Image src="/logo.webp" alt="SATYA Facility Services" width={70} height={70} priority />
           </Link>
           <nav className={open ? "nav open" : "nav"}>
             {nav.map(([n, u]) => (

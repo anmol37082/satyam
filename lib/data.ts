@@ -112,9 +112,9 @@ export const serviceImages: Record<(typeof services)[number]["slug"], string> = 
   "security-services": "/images/security.webp",
   "housekeeping-services": "/images/housekeeping-services.webp",
   "gardening-landscaping": "/images/Gardening&Landscaping.webp",
-  "driver-services": "/images/uniforms-manpower.webp",
-  "pantry-services": "/images/hospitality-staff.webp",
-  "gda-services": "/images/patientcare.webp",
+  "driver-services": "/images/driverservice.webp",
+  "pantry-services": "/images/pentryboy.webp",
+  "gda-services": "/images/gda.webp",
   "patient-care-services": "/images/patientcare.webp",
 };
 const removedGalleryImages = new Set([

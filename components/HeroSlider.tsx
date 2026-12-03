@@ -7,18 +7,22 @@ import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 const slides = [
   {
     src: "/images/homehero1.webp",
+    mobileSrc: "/images/homeheromob(1).webp",
     label: "SATYA facility services",
   },
   {
     src: "/images/homehero2.webp",
+    mobileSrc: "/images/homeheromob(2).webp",
     label: "Professional facility management",
   },
   {
     src: "/images/homehero3.webp",
+    mobileSrc: "/images/homeheromob(3).webp",
     label: "SATYA professional service team",
   },
   {
     src: "/images/homehero4.webp",
+    mobileSrc: "/images/homeheromob(4).webp",
     label: "SATYA facility services team",
   },
 ];
@@ -64,13 +68,16 @@ export default function HeroSlider() {
             aria-hidden={index !== activeSlide}
             key={slide.src}
           >
-            <Image
-              src={slide.src}
-              alt=""
-              fill
-              priority={index === 0}
-              sizes="100vw"
-            />
+            <picture>
+              <source media="(max-width: 700px)" srcSet={slide.mobileSrc} />
+              <Image
+                src={slide.src}
+                alt=""
+                fill
+                priority={index === 0}
+                sizes="100vw"
+              />
+            </picture>
           </div>
         ))}
       </div>

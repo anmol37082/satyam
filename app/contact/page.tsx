@@ -13,13 +13,10 @@ export default function Contact() {
   return (
     <>
       <section className="page-hero page-hero-photo">
-        <Image
-          src="/images/satya-team-hero.png"
-          alt="SATYA facility services team"
-          fill
-          priority
-          sizes="100vw"
-        />
+        <picture className="page-hero-picture">
+          <source media="(max-width: 700px)" srcSet="/images/homeheromob(3).webp" />
+          <Image src="/images/homehero3.webp" alt="SATYA facility services team" fill priority sizes="100vw" />
+        </picture>
         <div className="page-hero-shade" />
         <div className="container page-hero-content">
           <div className="eyebrow light">
