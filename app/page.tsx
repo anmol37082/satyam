@@ -20,6 +20,16 @@ import { services, gallery } from "@/lib/data";
 import ServiceCard from "@/components/ServiceCard";
 import HeroSlider from "@/components/HeroSlider";
 import ScrollReveal from "@/components/ScrollReveal";
+
+const trustedBrands = [
+  { name: "Tata Motors", logo: "/trustedbrands/Tata_Motors_logo_transparent.webp" },
+  { name: "Mayo Healthcare", logo: "/trustedbrands/Mayo_Healthcare_logo_transparent.webp" },
+  { name: "Mahindra", logo: "/trustedbrands/Mahindra_logo_transparent.webp" },
+  { name: "Kaushal Hospital Kharar", logo: "/trustedbrands/Kaushal_Hospital_Kharar_transparent.webp" },
+  { name: "INDUS", logo: "/trustedbrands/INDUS_logo_transparent.webp" },
+  { name: "Grecian Hospital", logo: "/trustedbrands/Grecian_Hospital_logo_transparent.webp" },
+];
+
 export default function Home() {
   return (
     <>
@@ -262,24 +272,9 @@ export default function Home() {
                 aria-hidden={copy === 1 ? "true" : undefined}
                 key={copy}
               >
-                {Array.from({ length: 10 }, (_, index) => (
-                  <div
-                    className={`trusted-brand-logo trusted-brand-logo-${index + 1}`}
-                    role="img"
-                    aria-label={[
-                      "Nexora Tech",
-                      "Zenith Air Airline",
-                      "Fruvia Food",
-                      "Bolt Motors Cars",
-                      "Aurum Bank",
-                      "Pulse Fit Sports",
-                      "Lumo Fashion",
-                      "Orbit Media",
-                      "Terra Energy",
-                      "Cloudy Cloud",
-                    ][index]}
-                    key={index}
-                  >
+                {trustedBrands.map(({ name, logo }) => (
+                  <div className="trusted-brand-logo" key={name}>
+                    <Image src={logo} alt={name} width={200} height={120} />
                   </div>
                 ))}
               </div>
