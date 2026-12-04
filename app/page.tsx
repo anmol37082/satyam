@@ -23,6 +23,7 @@ import ScrollReveal from "@/components/ScrollReveal";
 
 const trustedBrands = [
   { name: "Tata Motors", logo: "/trustedbrands/Tata_Motors_logo_transparent.webp" },
+  { name: "Kia", logo: "/trustedbrands/Kia_logo_transparent_HD.webp" },
   { name: "Mayo Healthcare", logo: "/trustedbrands/Mayo_Healthcare_logo_transparent.webp" },
   { name: "Mahindra", logo: "/trustedbrands/Mahindra_logo_transparent.webp" },
   { name: "Kaushal Hospital Kharar", logo: "/trustedbrands/Kaushal_Hospital_Kharar_transparent.webp" },
